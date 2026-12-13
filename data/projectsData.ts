@@ -7,6 +7,18 @@ interface Project {
 
 const projectsData: Project[] = [
   {
+    title: 'Cozytopia',
+    description: `A study app we built for the Burn The Chat hackathon. Answer a few quick questions and Cozytopia pins a plan for your schoolwork to the wall of a cozy room that builds itself while you watch, with rain on the window and a lo-fi jazz band playing.`,
+    imgSrc: '/static/images/cozytopia.jpg',
+    href: 'https://cozytopia.arthurmeimei.com',
+  },
+  {
+    title: 'Frooktions',
+    description: `A fraction math game played on a chessboard. Solve fraction problems to earn chess pieces, then place them to build your army while two AIs battle it out. Harder math earns stronger pieces, so your math decides who wins.`,
+    imgSrc: '/static/images/frooktions.jpg',
+    href: '/frooktions',
+  },
+  {
     title: 'FocusPaw',
     description: `A study app we built for the IncludAI Neurodiversity Hackathon. FocusPaw smart-sorts homework by due date and difficulty, runs 50/10 focus sessions, and uses a companion named Mochi to gently keep you on track.`,
     imgSrc: '/static/images/focuspaw.jpg',
